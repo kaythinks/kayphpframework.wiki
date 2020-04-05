@@ -15,4 +15,4 @@ This method is used for creating data in the database by passing the request obj
 
 This method is used for creating data in the database by passing the request object as an argument e.g **User::createAuth($request)**.
 
-**
+***
