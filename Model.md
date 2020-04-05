@@ -9,3 +9,10 @@ It is used for declaring column types when migrating a table.
 **`public static function create($request) : string`**
 
 This method is used for creating data in the database by passing the request object as an argument e.g **User::create($request)**.
+
+***
+**`public static function createAuth($request) : bool`**
+
+This method is used for creating data in the database by passing the request object as an argument e.g **User::createAuth($request)**.
+
+**
