@@ -16,3 +16,8 @@ This method is used for creating data in the database by passing the request obj
 This method is used for creating data in the database by passing the request object as an argument e.g **User::createAuth($request)**.
 
 ***
+**`public static function all() : array `**
+
+This method is for retrieving all the table data from the database e.g User::all()
+
+***
