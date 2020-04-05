@@ -7,4 +7,5 @@ It is used for declaring column types when migrating a table.
 
 ***
 **`public static function create($request)`**
-This method is used for creating data in the database by passing the request object as an argument e.g User::create($request).
+
+This method is used for creating data in the database by passing the request object as an argument e.g **User::create($request)**.
