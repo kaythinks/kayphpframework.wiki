@@ -18,6 +18,6 @@ This method is used for creating data in the database by passing the request obj
 ***
 **`public static function all() : array `**
 
-This method is for retrieving all the table data from the database e.g User::all()
+This method is for retrieving all the table data from the database e.g **User::all()**
 
 ***
