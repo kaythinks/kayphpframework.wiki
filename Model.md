@@ -1,6 +1,6 @@
 The Model class has a couple of methods namely ,
 ***
-`public function getDBType(array $data, string $key)`
-### This method has a public access modifier hence it can only be accessed by instantiating the Model class.
+**`public function getDBType(array $data, string $key)`**
+ # This method has a public access modifier hence it can only be accessed by instantiating the Model class.
 
 ***
