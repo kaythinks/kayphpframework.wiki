@@ -1,3 +1,5 @@
+
+***
 The Cron class has two  methods namely,
 
 ***
@@ -14,3 +16,7 @@ The method accepts logics for running the cron e.g
 
 
 	
+
+***
+**`public function logic(string $className)`**
+This method is used for instantiating the class with the logic e.g **$this->logic(Testcron::class)**
