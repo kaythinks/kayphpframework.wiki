@@ -1,4 +1,4 @@
-The Database accepts accepts over 13 drivers since it's PDO powered, You simply need to define the constants below and you are good to go.
+The Database accepts over 13 drivers since it's PDO powered, You simply need to define the constants below and you are good to go.
 
 `const DB_HOST = "127.0.0.1";`
 `const DB_USER = "root";`
