@@ -23,21 +23,22 @@ This function is used to enable CORS(Cross origin resource sharing), it should b
  `* @return JSON Response`
 `*/`
 
-`public function getResponse(){`
-    `try {`
-			
-	`enable_cors();`
-	`http_response_code(200);`
+`public function getResponse(){
 
-	`$data = [`
-		  `"success" => "Successfully Touched this API Endpoint",`
-		  `"random_quote" => Goodthoughts::generateThought()`
-		`];`
-
-		`echo json_encode($data);`
-	`} catch (\Exception $e) {`
+    try {
 			
-		`Logger::error($e);`
-		`echo json_encode($e->getMessage());`
-        `}`
-`}`
+	enable_cors();
+	http_response_code(200);
+
+	$data = [
+		  "success" => "Successfully Touched this API Endpoint",
+		  "random_quote" => Goodthoughts::generateThought()
+		];
+
+		echo json_encode($data);
+	} catch (\Exception $e) {
+			
+		Logger::error($e);
+		echo json_encode($e->getMessage());
+        }
+}
