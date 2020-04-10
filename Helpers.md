@@ -16,11 +16,13 @@ The **csrf_token()** is called in forms to prevent CSRF attacks, it accepts no a
 **enable_cors()**
 
 This function is used to enable CORS(Cross origin resource sharing), it should be called before the actual code is written in a method e.g 
+
 `/**`
  `* This method is for accessing an API endpoint`
  `* `
  `* @return JSON Response`
 `*/`
+
 `public function getResponse(){`
 
     `try {`
