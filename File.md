@@ -1,4 +1,4 @@
-The file method only has one method. 
+The File class only has one method. 
 
 ***
 **public static function upload(array $file)**
