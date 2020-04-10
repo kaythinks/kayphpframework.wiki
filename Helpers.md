@@ -25,6 +25,7 @@ This function is used to enable CORS(Cross origin resource sharing), it should b
 
 public function getResponse()
 {
+
     try {
 			
 	enable_cors();
