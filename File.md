@@ -1,0 +1,1 @@
+The file method only has one method called **public static function upload(array $file)**
