@@ -16,22 +16,27 @@ The **csrf_token()** is called in forms to prevent CSRF attacks, it accepts no a
 **enable_cors()**
 
 This function is used to enable CORS(Cross origin resource sharing), it should be called before the actual code is written in a method e.g 
-`public function getResponse(){`
+/**
+ * This method is for accessing an API endpoint
+ * 
+ * @return JSON Response
+*/
+public function getResponse(){
 
-		`try {`
+    try {
 			
-			`enable_cors();`
-			`http_response_code(200);`
+	enable_cors();
+	http_response_code(200);
 
-			`$data = [`
-				`"success" => "Successfully Touched this API Endpoint",`
-				`"random_quote" => Goodthoughts::generateThought()`
-			`];`
+	$data = [
+		  "success" => "Successfully Touched this API Endpoint",
+		  "random_quote" => Goodthoughts::generateThought()
+		];
 
-			`echo json_encode($data);`
-		`} catch (\Exception $e) {`
+		echo json_encode($data);
+	} catch (\Exception $e) {
 			
-			`Logger::error($e);`
-			`echo json_encode($e->getMessage());`
-		`}`
-	`}`
+		Logger::error($e);
+		echo json_encode($e->getMessage());
+        }
+}
