@@ -23,8 +23,8 @@ This function is used to enable CORS(Cross origin resource sharing), it should b
  `* @return JSON Response`
 `*/`
 
-`public function getResponse(){
-
+public function getResponse()
+{
     try {
 			
 	enable_cors();
@@ -41,4 +41,4 @@ This function is used to enable CORS(Cross origin resource sharing), it should b
 		Logger::error($e);
 		echo json_encode($e->getMessage());
         }
-}`
+}
