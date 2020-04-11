@@ -11,6 +11,7 @@
 * Migration
 * Redis
 * Request
+* Hash
 * Router
 * Seeding
 * Validator
