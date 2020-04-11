@@ -16,3 +16,4 @@
 * Seeding
 * Validator
 * IoC Container
+* Session
