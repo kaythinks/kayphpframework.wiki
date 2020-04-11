@@ -6,8 +6,8 @@ This class has two methods namely,
 
 This method is used for seeding data into the database, it can be accessed like this,
 
-                 public function run()
-	         {
+               public function run()
+	       {
 	         $this->seedData('Countries', (new Request())->push([
 			"country_name" => "Nigeria",
 			"country_code" => "NG"
