@@ -6,6 +6,7 @@ This framework has a sleek routing system which has support for the following HT
 **public static function get(string $url,  $controllerDatas)**
 
 This method is used for making GET requests, it can be accessed in the following ways,
+
                  use App\Systems\Router;
 
                  use App\Systems\Request;  
