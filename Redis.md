@@ -44,7 +44,7 @@ This method is used for removing a key value. It can be called like this e.g **(
 
 ***
 
-**public function flushAllValues() **
+**public function flushAllValues()**
 
 This method is used for removing all keys. It can be called like this e.g **(new \App\Systems\Redis())->flushAllValues()**.
 
