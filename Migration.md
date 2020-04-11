@@ -8,7 +8,7 @@ To migrate a model class simply add it to the register method like this **$this-
 
 Here is an example,
 
-        public function register()
+       public function register()
 	{
 		//$this->db->createTable('Enter Model Name Here');
 	
