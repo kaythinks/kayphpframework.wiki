@@ -5,6 +5,7 @@ This class has two methods namely,
 **public function run()**
 
 This method is used for seeding data into the database, it can be accessed like this,
+
                  public function run()
 	         {
 	         $this->seedData('Countries', (new Request())->push([
