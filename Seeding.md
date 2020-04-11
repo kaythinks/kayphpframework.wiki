@@ -38,6 +38,6 @@ Run this composer command **composer seed tables** to migrate the data into the 
 
 **public function seedData(string $model, $request)**
 
-This method is used for seeding the Data. It is called in the **run** method like this **$this->seedData(string $model, $request)**
+This method is used for seeding the Data. It is called in the **run** method like this **$this->seedData(string $model, $request)**. The $model variable must be the name of the Model declared in the Models folder.
 
 ***
